@@ -1,7 +1,7 @@
 Welcome to the ansible wiki!
 
-Trainer Details:
+Trainer Details:  
 ***
 
-SHUBHAM SRINIVASTAVA (SAM)
-shshriva@redhat.com
+SHUBHAM SRINIVASTAVA (SAM)  
+shshriva@redhat.com  
